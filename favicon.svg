@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+    <rect width="64" height="64"
+          rx="12" fill="#173e35"/>
+
+    <path d="M5 43 L23 16 L34 32 L43 21 L59 43 Z"
+          fill="#c89b52"/>
+
+    <path d="M17 25 L23 16 L29 25 Z"
+          fill="#f5f2ea"/>
+
+    <text x="32" y="56"
+          font-family="Arial, sans-serif"
+          font-size="14"
+          font-weight="bold"
+          text-anchor="middle"
+          fill="#f5f2ea">DB</text>
+
+</svg>

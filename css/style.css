@@ -1,0 +1,457 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f2ea;
+    color: #26332e;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navigation */
+
+header {
+    background-color: #173e35;
+    padding: 20px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: #c89b52;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    color: #c89b52;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 450px;
+    background-color: #173e35;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.5)),
+        url("../media/images/brasov-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #c89b52;
+    color: #173e35;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #dfb879;
+}
+
+/* Content */
+
+.section {
+    padding: 40px 0;
+}
+
+h2, h3 {
+    color: #173e35;
+}
+
+/* Attraction cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.attraction-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #173e35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 599px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+}
+
+/* Attractions page */
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.controls input,
+.controls select {
+    flex: 1 1 250px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: white;
+    color: #173e35;
+}
+
+.controls input:focus,
+.controls select:focus {
+    outline: 2px solid #c89b52;
+}
+
+#results-count {
+    color: #173e35;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* Attraction categories */
+
+.category-label {
+    display: inline-block;
+    background-color: #e7eee8;
+    color: #173e35;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+/* Expandable attraction details */
+
+details {
+    margin: 15px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #173e35;
+}
+
+/* Keep the footer at the bottom */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* About page */
+
+.intro-text {
+    font-size: 20px;
+    color: #40564d;
+    margin-bottom: 25px;
+}
+
+.about-image {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.about-section {
+    margin-bottom: 40px;
+}
+
+.about-section h2 {
+    border-left: 5px solid #c89b52;
+    padding-left: 15px;
+}
+
+.info-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 4px solid #c89b52;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 599px) {
+
+    .about-image {
+        height: 250px;
+    }
+
+    .intro-text {
+        font-size: 17px;
+    }
+
+}
+
+/* Contact page */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-form-container,
+.contact-information {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    min-width: 0;
+}
+
+.contact-form-container label {
+    display: block;
+    font-weight: bold;
+    color: #173e35;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.contact-form-container input,
+.contact-form-container select,
+.contact-form-container textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    background-color: #ffffff;
+}
+
+.contact-form-container input:focus,
+.contact-form-container select:focus,
+.contact-form-container textarea:focus {
+    outline: 2px solid #c89b52;
+    border-color: #c89b52;
+}
+
+.contact-form-container textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form-container button {
+    margin-top: 20px;
+}
+
+/* Clear form button */
+
+.reset-btn {
+    background-color: #e7e7e7;
+    color: #173e35;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reset-btn:hover {
+    background-color: #d5d5d5;
+}
+
+/* Contact information */
+
+.contact-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.form-note {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Form feedback */
+
+#form-status:empty {
+    display: none;
+}
+
+#form-status.success {
+    background-color: #e1f2e5;
+    color: #205c32;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+#form-status.error {
+    background-color: #fbe4e4;
+    color: #a12626;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+/* Contact page responsive design */
+
+@media (max-width: 767px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-container,
+    .contact-information {
+        padding: 20px;
+    }
+
+}
+
+/* Website accessibility */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 15px;
+    background-color: #173e35;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    z-index: 1000;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Keyboard focus indicators */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #173e35;
+    outline-offset: 4px;
+}
+
+header a:focus-visible {
+    outline-color: #c89b52;
+}
+
+/* Reduce motion for accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

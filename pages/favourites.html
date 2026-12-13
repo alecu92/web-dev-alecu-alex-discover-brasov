@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discover Brașov | Favourites</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+<a class="skip-link" href="#main-content">
+    Skip to content
+</a>
+    <header>
+        <div class="container navbar">
+
+            <a class="logo" href="index.html">
+                Discover Brașov
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="attractions.html">
+                        Attractions
+                    </a></li>
+
+                    <li><a href="favourites.html"
+                           aria-current="page">
+                        Favourites <span id="fav-count">0</span>
+                    </a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+<main id="main-content" class="container section" tabindex="-1">
+
+        <h1>My Favourite Attractions</h1>
+
+        <p>
+            Save your favourite places and create
+            your own personal Brașov travel itinerary.
+        </p>
+
+        <p id="favourites-status" aria-live="polite"></p>
+
+        <div id="favourites-list" class="card-grid"></div>
+
+        <p>
+            <a href="attractions.html" class="btn">
+                Explore More Attractions
+            </a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Discover Brașov | CPU4104 Web Development</p>
+    </footer>
+
+</body>
+</html>

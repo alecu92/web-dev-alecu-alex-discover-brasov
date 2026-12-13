@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the most beautiful tourist attractions in Brasov, Romania.">
+
+    <title>Discover Brașov | Attractions</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+
+            <a class="logo" href="index.html">
+                Discover Brașov
+            </a>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="attractions.html"
+                           aria-current="page">
+                        Attractions
+                    </a></li>
+
+                    <li><a href="favourites.html">
+                        Favourites <span id="fav-count">0</span>
+                    </a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+<main id="main-content" class="container section" tabindex="-1">
+
+        <h1>Explore Brașov</h1>
+
+        <p>
+            Discover historic landmarks, cultural experiences,
+            spectacular mountains and beautiful natural landscapes.
+        </p>
+
+        <div class="controls">
+
+            <input type="search"
+                   id="search"
+                   placeholder="Search attractions..."
+                   aria-label="Search attractions">
+
+            <select id="category"
+                    aria-label="Filter by category">
+
+                <option value="all">All categories</option>
+                <option value="history">History</option>
+                <option value="culture">Culture</option>
+                <option value="nature">Nature</option>
+
+            </select>
+
+        </div>
+
+        <p id="results-count" aria-live="polite"></p>
+
+        <div id="attractions-list" class="card-grid"></div>
+
+</main>
+<footer>
+    <p>&copy; 2026 Discover Brașov | CPU4104 Web Development</p>
+</footer>
+</body>
+</html>
